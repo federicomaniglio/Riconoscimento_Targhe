@@ -16,8 +16,8 @@ Assicurati di avere queste cose installate sul tuo computer:
 ### **0. Scarica il progetto**
 Prima di tutto, devi avere i file sul tuo computer. Apri il terminale e scrivi:
 ```bash
-git clone <URL_DEL_TUO_REPOSITORY>
-cd lezione1OpenCV
+git clone https://github.com/federicomaniglio/Riconoscimento_Targhe.git
+cd Riconoscimento_Targhe
 ```
 *(Se lo hai scaricato come file ZIP, estrailo e apri il terminale dentro la cartella).*
 
